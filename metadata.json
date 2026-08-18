@@ -1,0 +1,6 @@
+{
+  "name": "Ótica Vision - Óculos, Lentes & Reparos",
+  "description": "Catálogo completo de armações, lentes coloridas e serviços de reparo e ajuste com links diretos para Shopee, Mercado Livre, redes sociais e WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
